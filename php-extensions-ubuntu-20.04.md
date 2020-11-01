@@ -1,3 +1,70 @@
+# PHP Extensions on ubuntu-20.04
+## PHP 7.3
+
+```
+[PHP Modules]
+amqp
+apcu
+ast
+calendar
+Core
+ctype
+curl
+date
+dom
+exif
+fileinfo
+filter
+ftp
+gettext
+hash
+iconv
+igbinary
+intl
+json
+libxml
+mbstring
+memcache
+memcached
+mongodb
+msgpack
+openssl
+pcntl
+pcre
+PDO
+Phar
+posix
+readline
+redis
+Reflection
+session
+shmop
+SimpleXML
+sockets
+sodium
+SPL
+standard
+sysvmsg
+sysvsem
+sysvshm
+tokenizer
+wddx
+xdebug
+xml
+xmlreader
+xmlwriter
+xsl
+yaml
+Zend OPcache
+zlib
+zmq
+
+[Zend Modules]
+Xdebug
+Zend OPcache
+
+```
+
 ## PHP 7.4
 
 ```
